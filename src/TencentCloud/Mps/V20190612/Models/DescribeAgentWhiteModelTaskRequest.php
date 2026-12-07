@@ -18,20 +18,20 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * QueryHunyuan3DTask请求参数结构体
+ * DescribeAgentWhiteModelTask请求参数结构体
  *
- * @method string getTaskId() 获取<p>任务ID</p>
- * @method void setTaskId(string $TaskId) 设置<p>任务ID</p>
+ * @method string getTaskId() 获取<p>创建Agent白模任务时，返回的任务ID。</p>
+ * @method void setTaskId(string $TaskId) 设置<p>创建Agent白模任务时，返回的任务ID。</p>
  */
-class QueryHunyuan3DTaskRequest extends AbstractModel
+class DescribeAgentWhiteModelTaskRequest extends AbstractModel
 {
     /**
-     * @var string <p>任务ID</p>
+     * @var string <p>创建Agent白模任务时，返回的任务ID。</p>
      */
     public $TaskId;
 
     /**
-     * @param string $TaskId <p>任务ID</p>
+     * @param string $TaskId <p>创建Agent白模任务时，返回的任务ID。</p>
      */
     function __construct()
     {
